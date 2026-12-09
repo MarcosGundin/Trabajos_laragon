@@ -1,39 +1,48 @@
 <?php
 declare(strict_types=1);
 
-/**
- * Escapa texto para imprimirlo seguro en HTML (evita XSS).
- */
+/** Escapa texto para imprimirlo de forma segura en HTML. */
 function e(string|int|float|null $value): string
 {
-    return htmlspecialchars((string) $value, ENT_QUOTES, 'UTF-8');
+    return htmlspecialchars((string) $value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 }
 
-/**
- * funcion que lee las tareas del csv
- */
-
+/** Lee todas las tareas del CSV y devuelve una lista de arrays asociativos. */
 function readTasks(string $file): array
 {
-    if (!is_file($file) || !file_exists($file)) {
-        return [];
-    }
-    $h = fopen($file, 'r');
-    if ($h === false) {
+    if (!is_file($file) || !is_readable($file)) {
         return [];
     }
 
-    $tareas = [];
+    $handle = fopen($file, 'r');
 
-    flock($h, LOCK_SH);
-    $header = fgetcsv($h);
-    while ($row = fgetcsv($h)) {
-        if (count($row) === count($header)) {
-            $tareas = array_combine($header, $row);
+    if ($handle === false) {
+        return [];
+    }
+
+    $tasks = [];
+
+    flock($handle, LOCK_SH);
+
+    $header = fgetcsv($handle);
+
+    if ($header !== false) {
+        while (($row = fgetcsv($handle)) !== false) {
+
+            if (count($row) !== count($header)) {
+                continue;
+            }
+
+            $task = array_combine($header, $row);
+
+            if ($task !== false) {
+                $tasks[] = $task;
+            }
         }
     }
-    flock($h, LOCK_UN);
-    fclose($h);
-    return $tareas;
-}
 
+    flock($handle, LOCK_UN);
+    fclose($handle);
+
+    return $tasks;
+}

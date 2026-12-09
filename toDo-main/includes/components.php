@@ -18,7 +18,7 @@ function renderTaskTable(array $tasks): string
         $importancia = (string)e($task['importancia']);
         $estado = (string)e($task['estado']);
 
-        $html .= '<tr><td>{$id}</td><td>{$nombre}</td><td>{$asignatura}</td><td>{$descripcion}</td><td>{$dia}</td><td>{$importancia}</td><td>{$estado}</td></tr>';
+        $html .= "<tr><td>{$id}</td><td>{$nombre}</td><td>{$asignatura}</td><td>{$descripcion}</td><td>{$dia}</td><td>{$importancia}</td><td>{$estado}</td></tr>";
     }
 
     return $html . '</table>';
