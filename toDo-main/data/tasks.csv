@@ -1,0 +1,26 @@
+idTarea,Nombre,Asignatura,Descripción,DiaEntrega,importancia,estado
+1,Ejercicios de integrales,Matemáticas,Resolver los problemas del 1 al 15 de la página 84,2026-11-29,1,en curso
+2,Problemas de cinemática,Física,Resolver ejercicios de tiro parabólico y movimiento circular,2026-11-25,1,pendiente
+3,Análisis balance contable,Economía,Calcular ratios de liquidez y solvencia de una empresa,2026-12-26,3,pendiente
+4,Análisis sintáctico,Lengua y Literatura,Analizar 10 oraciones compuestas subordinadas,2026-11-22,2,en curso
+5,Práctica de álgebra lineal,Matemáticas,Calcular determinantes y matrices inversas,2026-12-18,1,completado
+6,Ejercicios Phrasal Verbs,Inglés,Completar fichas de vocabulario de la unidad 5,2026-11-22,3,completado
+7,Esquema división celular,Biología,Dibujar y explicar las fases de la mitosis y meiosis,2026-12-23,3,pendiente
+8,Comentario literario,Lengua y Literatura,Analizar métricas y figuras retóricas del poema,2026-12-08,1,pendiente
+9,Informe valoración ácido-base,Química,Calcular concentración molar de la muestra,2026-12-09,2,completado
+10,Repaso examen cálculo,Matemáticas,Hacer el simulacro de examen del tema 4,2026-12-13,2,pendiente
+11,Tabla periódica,Química,Estudiar propiedades periódicas y enlaces químicos,2026-12-08,1,completado
+12,Informe laboratorio óptica,Física,Redactar conclusiones del experimento de refracción,2026-12-02,1,en curso
+13,Esquema leyes de Newton,Física,Preparar resumen visual de dinámica,2026-12-13,2,en curso
+14,Comentario de texto,Historia,Analizar documento histórico sobre la Revolución Industrial,2026-12-16,3,completado
+15,Estudio oferta y demanda,Economía,Graficar desplazamientos de curvas ante cambios de precio,2026-12-04,3,completado
+16,Práctica microscopio,Biología,Completar ficha de observación de tejidos vegetales,2026-12-01,2,en curso
+17,Depuración de código,Programación,Corregir errores en el algoritmo de ordenación,2026-12-23,1,en curso
+18,Línea temporal Siglo XIX,Historia,Crear cronología con los eventos principales en España,2026-11-22,3,en curso
+19,Práctica estructuras de datos,Programación,Implementar listas enlazadas y árboles binarios en Python,2026-12-05,3,completado
+20,Preparar presentación oral,Inglés,Guion de 5 minutos sobre cultura anglosajona,2026-12-10,2,pendiente
+21,Cuestionario genética,Biología,Resolver problemas de herencia mendeliana,2026-12-03,3,en curso
+22,Resumen ética kantiana,Filosofía,Sintetizar los conceptos clave del imperativo categórico,2026-11-29,1,completado
+23,Proyecto base de datos,Programación,Diseñar diagrama entidad-relación y consultas SQL,2026-12-21,2,completado
+24,Ajuste de reacciones,Química,Balancear ecuaciones redox y estequiometría,2026-11-27,3,en curso
+25,Ensayo Segunda Guerra Mundial,Historia,Redacción de 1000 palabras sobre las causas del conflicto,2026-12-26,3,completado

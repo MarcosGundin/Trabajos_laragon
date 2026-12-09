@@ -1,0 +1,121 @@
+/* ===== Variables ===== */
+:root {
+    --app-primary: #4f46e5;
+    --app-primary-dark: #3730a3;
+    --app-bg: #f4f6fb;
+    --bs-body-bg: var(--app-bg);
+    --bs-primary: var(--app-primary);
+    --bs-primary-rgb: 79, 70, 229;
+    --bs-link-color: var(--app-primary);
+    --bs-link-hover-color: var(--app-primary-dark);
+}
+
+body {
+    background-color: var(--app-bg);
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ===== Navbar ===== */
+.app-navbar {
+    background: linear-gradient(135deg, #1e1b4b 0%, var(--app-primary) 100%);
+}
+
+.app-navbar .nav-link {
+    border-radius: 0.5rem;
+    padding: 0.5rem 0.9rem;
+    color: rgba(255, 255, 255, 0.75);
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.app-navbar .nav-link:hover {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.app-navbar .nav-link.active {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* ===== Hero (inicio) ===== */
+.hero {
+    background: linear-gradient(135deg, var(--app-primary) 0%, #7c3aed 100%);
+    color: #fff;
+    border-radius: 1rem;
+}
+
+/* ===== Cards ===== */
+.card {
+    border-radius: 0.9rem;
+    overflow: hidden;
+}
+
+.feature-card {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.12) !important;
+}
+
+.feature-icon {
+    width: 3rem;
+    height: 3rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.75rem;
+    background-color: rgba(79, 70, 229, 0.1);
+    color: var(--app-primary);
+    font-size: 1.4rem;
+}
+
+/* ===== Tabla de tareas ===== */
+.task-table thead th {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+    padding: 0.9rem 1rem;
+}
+
+.task-table td,
+.task-table tbody th {
+    padding: 0.85rem 1rem;
+}
+
+.task-table .task-done td:not(:last-child),
+.task-table .task-done th {
+    opacity: 0.6;
+}
+
+.task-table .task-done .fw-semibold {
+    text-decoration: line-through;
+}
+
+/* ===== Botones y formularios ===== */
+.btn-primary {
+    --bs-btn-bg: var(--app-primary);
+    --bs-btn-border-color: var(--app-primary);
+    --bs-btn-hover-bg: var(--app-primary-dark);
+    --bs-btn-hover-border-color: var(--app-primary-dark);
+    --bs-btn-active-bg: var(--app-primary-dark);
+    --bs-btn-active-border-color: var(--app-primary-dark);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--app-primary);
+    box-shadow: 0 0 0 0.25rem rgba(79, 70, 229, 0.2);
+}
+
+.form-label {
+    font-weight: 600;
+}
+
+/* ===== Footer ===== */
+.app-footer {
+    background-color: #1e1b4b;
+    color: rgba(255, 255, 255, 0.7);
+}
