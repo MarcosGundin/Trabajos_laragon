@@ -20,6 +20,7 @@
         'training.php' => 'Nuevo entrenamiento',
         'history.php' => 'Historial',
         'preferences.php' => 'Preferencias',
+        'inscripcion.php' => 'Inscripcion'
     ];
     
      // Cuanto viven las cookies: 30 dias, en segundos

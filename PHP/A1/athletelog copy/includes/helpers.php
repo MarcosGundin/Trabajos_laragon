@@ -276,4 +276,24 @@
 
         return true;
     }
+
+    //FUNCION PARA CALCULAR PRECIO DE LA COMPETICION
+    function calculatePrice(float $base, int $discount, array $extraPrices): float {
+    $precioFinal = $base - ($base * $discount / 100);
+
+    foreach ($extraPrices as $precioExtra) {
+        $precioFinal += $precioExtra;
+    }
+
+    return $precioFinal;
+    }
+
+    //FUNCION PARA OBTENER NUMERO SESIONES I DEMAS DE TRAINING.CSV
+
+    function recordsByType(array $trainings): array {
+
+    
+
+    return [];
+    }
 ?>

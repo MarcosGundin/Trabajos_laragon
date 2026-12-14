@@ -83,4 +83,24 @@ $days = [
     'sabado' => 'Sábado',
     'domingo' => 'Domingo'
 ];
+
+//ARRAYS PARA LA PAGINA DE INSCRIPCION
+
+$competitions = [
+    'Popular' => '20€',
+    'Regional' => '30€',
+    'Nacional' => '45€'
+];
+
+$categories = [
+    'Junior' => '50%',
+    'Senior' => '0%',
+    'Veterano' => '10%'
+];
+
+$extras = [
+    'camiseta' => '15€',
+    'comida' => '10€',
+    'seguro' => '5€'
+];
 ?>
