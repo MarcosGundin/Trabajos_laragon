@@ -1,0 +1,13 @@
+username,date,type,duration,rpe,notes,injury
+@MarcosGundin,2026-11-22,tecnica,47,3,,
+@MarcosGundin,2026-11-22,tecnica,40,4,,"Un poco de dolor articular"
+@DanielFiguereo,2026-11-22,fuerza,20,3,,
+@DanielFiguereo,2026-11-22,competicion,40,7,,"Un poco de dolor articular"
+@DanielFiguereo,2026-11-22,recuperacion,30,2,,
+@AlexVazquez,2026-11-22,fuerza,120,10,"Entrenamiento falso",
+@AlexVazquez,2026-11-22,fuerza,22,4,,
+@MarcosGundin,2026-01-01,fuerza,60,5,,
+@MarcosGundin,2026-01-01,fuerza,80,6,,
+@MarcosGundin,2026-01-01,resistencia,90,7,,Rodilla
+@MarcosGundin,2026-01-01,resistencia,120,4,,
+@MarcosGundin,2026-01-01,competicion,45,9,,Tobillo

@@ -1,0 +1,19 @@
+EJERCICIO 1
+El precio nunca debe venir del formulario, ni en un campo oculto, porque todo lo que llega por POST lo controla el usuario: con las herramientas del navegador
+(o con curl) puede cambiar el valor y pagar 0 EUR. El servidor debe recalcular el precio a partir de sus propios arrays ($competitions, $categories, $extras)
+usando solo las claves que el usuario ha elegido, que previamente se validan contra esos arrays.
+
+EJERCICIO 2
+Las cabeceras HTTP (Content-Type, Content-Disposition) van antes del cuerpo de la respuesta. En cuanto PHP envia el primer byte de HTML (incluso un espacio
+o un salto de linea), las cabeceras ya se han mandado y header() falla con "headers already sent". Por eso la descarga se procesa arriba, antes de
+renderHeader(), y acaba con exit.
+
+EJERCICIO 3
+Que el boton solo aparezca en mis retos es solo un efecto visual: nada impide que alguien fabrique su propia peticion POST (con curl o editando el HTML)
+mandando el id de un reto ajeno. Si el servidor no comprueba que el reto pertenece al usuario de la sesion, podria completar o borrar retos de otros.
+La unica comprobacion fiable es la del servidor.
+
+EJERCICIO 4
+La cookie se guarda en el navegador del usuario y viaja en cada peticion; la sesion guarda los datos en el servidor y el navegador solo tiene el
+identificador. El usuario puede modificar la cookie (por eso hay que validar su valor siempre); no puede modificar el contenido de $_SESSION,
+solo el servidor. Por eso los datos de confianza van en la sesion y las preferencias sin importancia en cookies.
